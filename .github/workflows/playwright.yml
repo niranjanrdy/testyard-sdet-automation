@@ -50,7 +50,7 @@ jobs:
 
       # Execute our existing authentication test on all browser projects.
       - name: Run authentication regression
-        run: npx playwright test tests/auth.spec.ts --workers=1
+        run: npx playwright test --workers=1
 
       # Preserve the HTML report even when the tests fail.
       - name: Upload Playwright report
