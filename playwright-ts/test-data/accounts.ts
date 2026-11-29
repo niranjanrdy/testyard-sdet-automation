@@ -11,8 +11,8 @@ export type TestAccount = {
  */
 export function createTestAccount(): TestAccount {
     return {
-        name: 'SDET Resgistration User',
-        email: 'sdet-${randomUUID()}@example.test',
+        name: 'SDET Registration User',
+        email: `sdet-${randomUUID()}@example.test`,
         password: 'TestYard#12345',
     };
 }
